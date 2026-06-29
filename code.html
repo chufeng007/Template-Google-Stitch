@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Asset Detail | Maintenix Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-tint": "#8c5000",
+                "inverse-surface": "#2f3130",
+                "tertiary": "#883ca6",
+                "on-surface-variant": "#554334",
+                "surface": "#f9f9f7",
+                "surface-variant": "#e2e3e1",
+                "primary-fixed": "#ffdcbf",
+                "playful-purple": "#9D50BB",
+                "on-surface": "#1a1c1b",
+                "inverse-primary": "#ffb874",
+                "warm-bg": "#F9F9F7",
+                "surface-container-low": "#f4f4f2",
+                "on-tertiary-container": "#691a87",
+                "on-secondary-container": "#006f66",
+                "tertiary-fixed": "#f9d8ff",
+                "background": "#f9f9f7",
+                "soft-teal": "#40E0D0",
+                "primary-container": "#ff9500",
+                "outline-variant": "#dbc2ad",
+                "secondary-fixed-dim": "#3adccc",
+                "on-error": "#ffffff",
+                "tertiary-container": "#e18fff",
+                "on-error-container": "#93000a",
+                "secondary": "#006a62",
+                "vibrant-orange": "#FF9500",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#6a3b00",
+                "on-tertiary-fixed": "#320046",
+                "outline": "#887361",
+                "on-tertiary": "#ffffff",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed": "#00201d",
+                "on-secondary": "#ffffff",
+                "surface-bright": "#f9f9f7",
+                "on-primary-fixed": "#2d1600",
+                "primary-fixed-dim": "#ffb874",
+                "secondary-container": "#5ef6e6",
+                "surface-dim": "#dadad8",
+                "ink": "#1A1A1A",
+                "tertiary-fixed-dim": "#edb1ff",
+                "on-tertiary-fixed-variant": "#6e208c",
+                "secondary-fixed": "#61f9e9",
+                "on-background": "#1a1c1b",
+                "on-primary-container": "#643700",
+                "surface-container-highest": "#e2e3e1",
+                "error": "#ba1a1a",
+                "primary": "#8c5000",
+                "surface-container-lowest": "#ffffff",
+                "inverse-on-surface": "#f1f1ef",
+                "surface-container": "#eeeeec",
+                "surface-container-high": "#e8e8e6",
+                "on-secondary-fixed-variant": "#005049"
+        },
+        "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-max": "1200px",
+                "margin-mobile": "16px",
+                "gutter": "24px",
+                "unit": "8px",
+                "margin-desktop": "40px"
+        },
+        "fontFamily": {
+                "headline-lg": ["Quicksand"],
+                "label-sm": ["Plus Jakarta Sans"],
+                "body-md": ["Plus Jakarta Sans"],
+                "headline-lg-mobile": ["Quicksand"],
+                "headline-md": ["Quicksand"],
+                "display-lg": ["Quicksand"],
+                "body-lg": ["Plus Jakarta Sans"],
+                "label-md": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- SIDE NAVBAR -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-white flex flex-col border-r border-surface-container py-8 z-50">
+<div class="px-6 mb-10">
+<h1 class="font-headline-md text-headline-md font-bold text-vibrant-orange">Maintenix Pro</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">Ops Command</p>
+</div>
+<nav class="flex-1 space-y-2 px-3">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container-low transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container-low transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">Tasks</span>
+</a>
+<!-- Active Tab: Assets -->
+<a class="flex items-center gap-3 px-4 py-3 text-playful-purple font-bold bg-tertiary-fixed rounded-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+<span class="font-label-md text-label-md">Assets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container-low transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-md text-label-md">Analytics</span>
+</a>
+</nav>
+<div class="px-3 mb-6">
+<button class="w-full py-4 bg-vibrant-orange text-white font-bold rounded-full flex items-center justify-center gap-2 hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-md text-label-md">New Work Order</span>
+</button>
+</div>
+<div class="mt-auto px-3 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container-low transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-4 border-t border-surface-container">
+<img class="w-10 h-10 rounded-full object-cover border-2 border-primary-fixed" data-alt="Close-up professional portrait of a maintenance supervisor wearing a clean dark uniform with industrial background, high-contrast lighting, sharp focus, professional digital photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEeyAbxtFVKHQJj69hl4mb9wuYsp2z3VzM8EpP7MymiLBhsxvwl5xhhZZAcaqCNn36sL8MDifCET_y5TiSUj3QUm7BCPxhqe1hHc5xyuBDAsgMY3K5Wur1reJxEFtOwWBn8QKWJy4XlmunTbOG0aa9mFlYl-WsYFmW--rPzRNdoaGtSMrdQDbzYAw8yyPrLy7jXAWBSCcYwzGz8-SEZviHOXFa_cUFkXmpVd7MC-K7o9o3FCtQ91BsFKGWiKuDFyLFsB0P-KGchD4"/>
+<div class="overflow-hidden">
+<p class="font-label-md text-label-md font-bold truncate">Alex Chen</p>
+<p class="text-[10px] text-on-surface-variant truncate">Chief Engineer</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TOP NAVBAR -->
+<header class="fixed top-0 right-0 left-64 h-20 bg-surface/80 backdrop-blur-md flex justify-between items-center px-margin-desktop z-40">
+<div class="flex items-center flex-1 max-w-xl">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-full pl-12 pr-6 py-3 text-body-md focus:ring-2 focus:ring-vibrant-orange" placeholder="Search for something awesome..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-8">
+<button class="text-vibrant-orange font-bold text-label-md px-6 py-2 border-2 border-vibrant-orange rounded-full hover:bg-vibrant-orange hover:text-white transition-all">
+                Emergency Call
+            </button>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<button class="hover:text-playful-purple transition-colors relative">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span>
+</button>
+<button class="hover:text-playful-purple transition-colors">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</button>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT CANVAS -->
+<main class="ml-64 pt-20 min-h-screen">
+<div class="p-margin-desktop max-w-container-max mx-auto">
+<!-- ASSET HEADER SECTION -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-10">
+<!-- Machine Visual & ID -->
+<div class="lg:col-span-8 flex flex-col md:flex-row gap-10 items-start md:items-center bg-white rounded-xl p-10 shadow-sm border border-surface-container">
+<div class="relative group shrink-0">
+<img class="w-56 h-56 rounded-lg object-cover shadow-xl transition-transform group-hover:scale-[1.02]" data-alt="A high-tech industrial robotic arm in a clean, modern manufacturing facility. The machine is illuminated by dramatic blue and white cinematic lighting, highlighting the metallic textures and precision joints. Dark, professional industrial aesthetic with high contrast and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDamYbHDTWoMxNZh42d1Maa8MVcqWgVgTD0FS3fmUh3ckeWWI99P_uvWAJYvziIs1EZWTTBQ3puMzPbWoh0tc3-SwcNgX_NlkGYwM1SSy3CpqzTWb19UhMtwXknPOyZmz42GZdI0IZttXbbQLrRgACqz_HTexvZ_NNYXNR01r-7JkIGABoEcfTziQ3GFfDaqtPBffDYiODKH8PhfKGIOMe5RNduidKzh98oNX4Ljk8SZw1ehXIWz8c8tkFkcRUvQGQasAt075zrcA"/>
+<div class="absolute inset-0 rounded-lg bg-vibrant-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-4">
+<span class="px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold uppercase tracking-widest shadow-sm">Active &amp; Healthy</span>
+<span class="text-on-surface-variant font-label-sm font-bold">#MX-992-BETA</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-3">Precision Milling Center v4</h2>
+<p class="text-on-surface-variant font-body-md max-w-xl leading-relaxed">Station 12 • Assembly Hall A. Primary component for aerospace structural machining. Last calibrated 4 days ago by Alex Chen.</p>
+<div class="flex gap-4 mt-8">
+<button class="bg-vibrant-orange text-white font-bold px-8 py-3.5 rounded-full flex items-center gap-2 hover:shadow-[0_8px_20px_rgba(255,149,0,0.3)] transition-all active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                                Log Issue
+                            </button>
+<button class="bg-white text-vibrant-orange border-2 border-vibrant-orange font-bold px-8 py-3.5 rounded-full flex items-center gap-2 hover:bg-vibrant-orange/5 transition-all active:scale-95">
+<span class="material-symbols-outlined">event</span>
+                                Schedule Maintenance
+                            </button>
+</div>
+</div>
+</div>
+<!-- QUICK METRICS -->
+<div class="lg:col-span-4 grid grid-cols-1 gap-4">
+<div class="bg-tertiary-fixed rounded-xl p-6 border border-tertiary-container/20 flex items-center gap-4 group hover:-translate-y-1 transition-all">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-playful-purple shadow-sm">
+<span class="material-symbols-outlined text-3xl">timer</span>
+</div>
+<div>
+<p class="text-on-tertiary-fixed-variant text-[11px] font-bold uppercase tracking-wider">Lifespan Used</p>
+<h4 class="text-2xl font-bold text-on-tertiary-fixed">62.4%</h4>
+<div class="w-32 h-2 bg-white/40 rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-playful-purple w-[62.4%] rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-primary-fixed rounded-xl p-6 border border-outline-variant/20 flex items-center gap-4 group hover:-translate-y-1 transition-all">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-vibrant-orange shadow-sm">
+<span class="material-symbols-outlined text-3xl">sentiment_satisfied</span>
+</div>
+<div>
+<p class="text-on-primary-fixed-variant text-[11px] font-bold uppercase tracking-wider">Service Age</p>
+<h4 class="text-2xl font-bold text-on-primary-fixed">14 Days</h4>
+<p class="text-[11px] text-on-primary-fixed-variant/70 mt-1">Next: 16 days</p>
+</div>
+</div>
+<div class="bg-secondary-container rounded-xl p-6 border border-on-secondary-container/10 flex items-center gap-4 group hover:-translate-y-1 transition-all">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-3xl">energy_savings_leaf</span>
+</div>
+<div>
+<p class="text-on-secondary-container text-[11px] font-bold uppercase tracking-wider">Efficiency</p>
+<h4 class="text-2xl font-bold text-secondary">98.2%</h4>
+<p class="text-[11px] text-secondary/70 mt-1">Increasing steadily</p>
+</div>
+</div>
+</div>
+</section>
+<!-- TABS & DETAIL VIEW -->
+<section>
+<div class="flex items-center gap-10 border-b border-surface-container mb-10 overflow-x-auto no-scrollbar">
+<button class="pb-5 px-2 border-b-4 border-vibrant-orange text-vibrant-orange font-bold whitespace-nowrap">Overview</button>
+<button class="pb-5 px-2 border-b-4 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap">History</button>
+<button class="pb-5 px-2 border-b-4 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap">Documents</button>
+<button class="pb-5 px-2 border-b-4 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap">Telemetry</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- LEFT COLUMN: ASSET TIMELINE -->
+<div class="lg:col-span-2 space-y-gutter">
+<div class="bg-white rounded-xl p-10 border border-surface-container shadow-sm">
+<div class="flex justify-between items-center mb-10">
+<h3 class="font-headline-md text-headline-md">Maintenance Journey</h3>
+<button class="text-vibrant-orange text-sm font-bold flex items-center gap-1 hover:underline">
+                                    View Log <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="relative space-y-12 before:content-[''] before:absolute before:left-[24px] before:top-2 before:bottom-2 before:w-[3px] before:bg-surface-container-low">
+<!-- Timeline Item 1 -->
+<div class="relative pl-16 group">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center z-10 transition-transform group-hover:scale-110 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-secondary text-xl">verified</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h5 class="text-on-surface font-bold text-lg">Monthly Tune-up Complete</h5>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">System-wide calibration and fresh lubricants applied. Everything running smooth!</p>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-on-surface-variant block uppercase tracking-tighter">Oct 12, 2023</span>
+<span class="text-[10px] font-bold text-secondary bg-secondary-container/30 px-2 py-0.5 rounded-full mt-1">STABLE</span>
+</div>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-16 group">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center z-10 transition-transform group-hover:scale-110 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-vibrant-orange text-xl">healing</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h5 class="text-on-surface font-bold text-lg">Quick Sensor Fix</h5>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">Replaced a sleepy proximity sensor on the X-axis. Back to full speed.</p>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-on-surface-variant block uppercase tracking-tighter">Sep 28, 2023</span>
+<span class="text-[10px] font-bold text-vibrant-orange bg-primary-fixed/30 px-2 py-0.5 rounded-full mt-1">REPAIRED</span>
+</div>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-16 group">
+<div class="absolute left-0 top-0 w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center z-10 transition-transform group-hover:scale-110 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-playful-purple text-xl">auto_awesome</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h5 class="text-on-surface font-bold text-lg">System Upgrade (v2.1.0)</h5>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">Installed the latest smart-logging firmware. Performance boosted by 5%.</p>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-on-surface-variant block uppercase tracking-tighter">Aug 15, 2023</span>
+<span class="text-[10px] font-bold text-playful-purple bg-tertiary-fixed/30 px-2 py-0.5 rounded-full mt-1">UPGRADED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SUB-SECTION: TECHNICAL SPECIFICATIONS -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-white rounded-xl p-8 border border-surface-container shadow-sm">
+<h4 class="text-playful-purple font-bold text-xs uppercase mb-6 flex items-center gap-2 tracking-widest">
+<span class="material-symbols-outlined text-lg">monitoring</span> Live Stats
+                                </h4>
+<ul class="space-y-4">
+<li class="flex justify-between border-b border-surface-container-low pb-3">
+<span class="text-on-surface-variant text-sm">Operating Temp</span>
+<span class="text-on-surface text-sm font-bold">42.5°C</span>
+</li>
+<li class="flex justify-between border-b border-surface-container-low pb-3">
+<span class="text-on-surface-variant text-sm">Peak Power</span>
+<span class="text-on-surface text-sm font-bold">12.8 kW</span>
+</li>
+<li class="flex justify-between">
+<span class="text-on-surface-variant text-sm">Vibration Index</span>
+<span class="text-secondary text-sm font-bold">Nominal</span>
+</li>
+</ul>
+</div>
+<div class="bg-white rounded-xl p-8 border border-surface-container shadow-sm">
+<h4 class="text-vibrant-orange font-bold text-xs uppercase mb-6 flex items-center gap-2 tracking-widest">
+<span class="material-symbols-outlined text-lg">group</span> Lead Operator
+                                </h4>
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-cover ring-4 ring-primary-fixed" data-alt="A photo of a skilled factory operator in protective gear, focused on a tablet interface, industrial setting with professional dark blue tones and soft lighting, corporate industrial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQF5R9pGG7y3sauG7x_CgU39jHR0upgZ9ompPWNTWn3PdBjei1OT9nyx8caDUBnpwnNSHZOKmeg1cd3ZsIZBO_75nSoK0-TYBUUI0rg4k_Pqd_iVxsCTHtnalCMzpnppzQOjY6rqLsAHTwIHYHbzolCep7nbSJavvyR1vC9uuNUEgME4bhlo7l_RK8pUO8bz6clycLROnRgBXJwQaoZ_TeTO8znUf9TuvuPV9p3LuD9r9OHO_stM03LGknmV_kpEkD9-0WBSxQM4A"/>
+<div>
+<p class="text-on-surface font-bold text-md">Marcus Vance</p>
+<p class="text-on-surface-variant text-[11px] font-medium">Senior Machinist • Shift A</p>
+</div>
+<button class="ml-auto w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-playful-purple hover:text-white transition-all shadow-sm">
+<span class="material-symbols-outlined text-xl">chat</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: DOCUMENTS & RELATED ASSETS -->
+<div class="space-y-gutter">
+<!-- DOCUMENTS CARD -->
+<div class="bg-white rounded-xl p-8 border border-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-bold text-on-surface text-lg">Knowledge Base</h3>
+<button class="text-xs text-vibrant-orange font-bold hover:underline">Upload</button>
+</div>
+<div class="space-y-4">
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-all border border-transparent hover:border-surface-container" href="#">
+<div class="w-12 h-12 rounded-lg bg-error/10 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-bold truncate text-on-surface">Manual_V4_Final.pdf</p>
+<p class="text-[10px] font-bold text-on-surface-variant/60 uppercase">12.4 MB • May 2023</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-all border border-transparent hover:border-surface-container" href="#">
+<div class="w-12 h-12 rounded-lg bg-soft-teal/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">table_chart</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-bold truncate text-on-surface">Calibration_Log_Oct.csv</p>
+<p class="text-[10px] font-bold text-on-surface-variant/60 uppercase">1.2 MB • 4 days ago</p>
+</div>
+</a>
+</div>
+</div>
+<!-- LIVE SENSOR FEED -->
+<div class="bg-white rounded-xl p-8 border border-surface-container shadow-sm overflow-hidden relative">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-on-surface text-lg">Live Telemetry</h3>
+<div class="flex items-center gap-1.5 px-3 py-1 bg-secondary-container/30 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-widest">Live</span>
+</div>
+</div>
+<!-- Chart visualization -->
+<div class="h-40 flex items-end gap-1.5 px-2 relative">
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[40%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[60%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[45%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[75%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[85%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[55%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[95%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[70%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[65%]"></div>
+<div class="flex-1 bg-playful-purple/20 hover:bg-playful-purple transition-all rounded-t-md h-[50%]"></div>
+</div>
+<div class="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold uppercase tracking-widest px-2 opacity-50">
+<span>12:00</span>
+<span>12:15</span>
+<span>12:30</span>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-low rounded-xl text-center">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-1">RPM</p>
+<p class="text-xl font-bold text-on-surface">3,450</p>
+</div>
+<div class="p-4 bg-surface-container-low rounded-xl text-center">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-1">Torque</p>
+<p class="text-xl font-bold text-on-surface">122 Nm</p>
+</div>
+</div>
+</div>
+<!-- MAINTENANCE QR -->
+<div class="bg-gradient-to-br from-playful-purple to-tertiary-container p-8 rounded-xl text-white flex items-center gap-6 shadow-lg shadow-playful-purple/20">
+<div class="bg-white p-2.5 rounded-xl shadow-inner">
+<div class="w-14 h-14 bg-on-surface flex items-center justify-center rounded-lg">
+<!-- QR Mock -->
+<div class="grid grid-cols-4 grid-rows-4 gap-0.5 w-full h-full p-1.5">
+<div class="bg-white"></div><div class="bg-transparent"></div><div class="bg-white"></div><div class="bg-white"></div>
+<div class="bg-white"></div><div class="bg-white"></div><div class="bg-transparent"></div><div class="bg-white"></div>
+<div class="bg-transparent"></div><div class="bg-white"></div><div class="bg-white"></div><div class="bg-transparent"></div>
+<div class="bg-white"></div><div class="bg-transparent"></div><div class="bg-transparent"></div><div class="bg-white"></div>
+</div>
+</div>
+</div>
+<div class="flex-1">
+<p class="font-bold text-md mb-1">Scan Asset Tag</p>
+<p class="text-xs text-white/80 leading-relaxed font-medium">Log field observations instantly with the mobile app.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<script>
+        // Micro-interactions for tab switching and hover effects
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('mousedown', () => {
+                btn.style.transform = 'scale(0.96)';
+            });
+            btn.addEventListener('mouseup', () => {
+                btn.style.transform = 'scale(1)';
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'scale(1)';
+            });
+        });
+
+        // Telemetry Animation
+        setInterval(() => {
+            const bars = document.querySelectorAll('.h-40 div');
+            bars.forEach(bar => {
+                const randomHeight = Math.floor(Math.random() * 80) + 15;
+                bar.style.height = randomHeight + '%';
+            });
+        }, 3000);
+    </script>
+</body></html>
